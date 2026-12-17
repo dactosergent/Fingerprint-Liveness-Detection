@@ -1,0 +1,6 @@
+{
+  "threshold": 0.02,
+  "target_bpcer": 0.03,
+  "val_apcer_at_threshold": 1.0,
+  "val_eer": 0.4772727272727273
+}
